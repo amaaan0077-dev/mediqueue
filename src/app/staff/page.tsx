@@ -7,23 +7,30 @@ export default function StaffPage() {
 
   return (
     <main className="min-h-screen bg-[#050b0d] text-white p-8">
-      <div className="max-w-6xl mx-auto">
-        <h1 className="text-3xl font-bold mb-2">
+      <div className="mx-auto max-w-6xl">
+
+        <h1 className="text-3xl font-bold">
           MediQueue Staff Dashboard
         </h1>
 
-        <p className="text-gray-400 mb-8">
-          Manage the hospital queue and call the next token.
+        <p className="mt-2 text-gray-400">
+          Manage hospital tokens and queue.
         </p>
 
-        <div className="rounded-2xl border border-gray-800 bg-[#101518] p-8">
-          <h2 className="text-xl font-semibold mb-4">
+        <div className="mt-8 rounded-2xl border border-gray-800 bg-[#101518] p-8">
+
+          <h2 className="text-xl font-semibold">
             Queue Management
           </h2>
 
+          <p className="mt-2 text-gray-400">
+            Staff can call the next waiting token.
+          </p>
+
           <button
+            type="button"
             onClick={() => setMessage("Staff dashboard is working.")}
-            className="rounded-xl bg-blue-600 px-6 py-3 font-semibold hover:bg-blue-700"
+            className="mt-6 rounded-xl bg-blue-600 px-6 py-3 font-semibold hover:bg-blue-700"
           >
             Call Next Token
           </button>
@@ -33,7 +40,9 @@ export default function StaffPage() {
               {message}
             </p>
           )}
+
         </div>
+
       </div>
     </main>
   );
